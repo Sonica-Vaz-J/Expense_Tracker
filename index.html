@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+
+<!-- Header -->
+<div class="header">
+<h1>Expense Tracker</h1>
+<p>Track your daily spending</p>
+</div>
+
+<!-- Grid Layout -->
+<div class="grid">
+
+<!-- LEFT: Add Expense -->
+<div class="card form-card">
+<h2>Add Expense</h2>
+
+<label>Description</label>
+<input type="text" id="description" placeholder="e.g. Lunch, Bus ticket...">
+
+<label>Amount (₹)</label>
+<input type="number" id="amount" placeholder="0">
+
+<label>Category</label>
+<select id="category">
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Entertainment</option>
+</select>
+
+<label>Date</label>
+<input type="date" id="date">
+
+<button onclick="addExpense()">+ Add Expense</button>
+</div>
+
+<!-- RIGHT: Dashboard -->
+<div class="card dashboard">
+<h2>Dashboard</h2>
+
+<div class="stats">
+<div class="stat-box">
+<p>Total Spent</p>
+<h3 id="totalAmount">₹0</h3>
+</div>
+
+<div class="stat-box">
+<p>No. of Expenses</p>
+<h3 id="totalCount">0</h3>
+</div>
+</div>
+
+<canvas id="expenseChart"></canvas>
+</div>
+
+</div>
+
+<!-- Expenses List -->
+<div class="card">
+<h2>Expenses</h2>
+
+<div id="insightsCard" style="display:none;">
+<h3>💡 Smart Insights</h3>
+<div id="insightMessage"></div>
+</div>
+
+<ul id="expenseList"></ul>
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
